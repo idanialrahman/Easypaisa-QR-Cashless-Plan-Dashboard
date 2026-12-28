@@ -1,0 +1,15 @@
+# Confidential Excel data
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.bak
+~$*
